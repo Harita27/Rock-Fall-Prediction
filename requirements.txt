@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+numpy
+scikit-learn
+xgboost
+joblib
+pydantic
+email-validator
+python-multipart
+databases
+aiosqlite

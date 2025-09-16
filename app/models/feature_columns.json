@@ -1,0 +1,8 @@
+[
+  "rainfall_mm",
+  "temp_C",
+  "slope_angle_deg",
+  "terrain_roughness",
+  "vibration",
+  "displacement"
+]
